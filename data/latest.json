@@ -1,6 +1,6 @@
 {
   "organization_id": "333719471505834",
-  "generated_at": "2026-11-28T07:45:43.954469+00:00",
+  "generated_at": "2026-11-29T07:13:43.199000+00:00",
   "months_fetched": [
     "2025-01",
     "2025-02",
@@ -27,19 +27,19 @@
     "2026-11"
   ],
   "months_pending_backfill": [],
-  "total_images": 3168690,
+  "total_images": 3168874,
   "total_sequences": 7970,
   "total_users": 56,
   "total_countries": 17,
-  "total_km_covered": 25158.183,
+  "total_km_covered": 25158.184,
   "km_covered_note": "Straight-line (haversine) distance between consecutive images in the same sequence, summed. Not road-network distance - undercounts actual route length, and accuracy depends on capture density.",
   "by_country": [
     {
       "country": "Taiwan, Province of China",
-      "images": 1428788,
+      "images": 1428972,
       "sequences": 4042,
       "users": 1,
-      "km": 13842.506
+      "km": 13842.507
     },
     {
       "country": "T\u00fcrkiye",
@@ -158,7 +158,7 @@
     {
       "username": "hcyen",
       "user_id": "101914818722206",
-      "images": 1450073,
+      "images": 1450257,
       "sequences": 4097,
       "countries": [
         "China",
@@ -167,7 +167,7 @@
         "Macao",
         "Taiwan, Province of China"
       ],
-      "km": 14016.672
+      "km": 14016.673
     },
     {
       "username": "unen",
@@ -2538,9 +2538,9 @@
     },
     {
       "date": "2026-11-27",
-      "images": 29847,
+      "images": 30031,
       "sequences": 69,
-      "km": 319.338
+      "km": 319.339
     }
   ],
   "by_sequence": [
@@ -2656,7 +2656,7 @@
     },
     {
       "sequence_id": "AB3UXsCxpn0Dl8HzaJThiK",
-      "images": 995,
+      "images": 1000,
       "km": 33.361,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -2906,7 +2906,7 @@
     },
     {
       "sequence_id": "ENVtgQ1kRYMeuB4dZObCHU",
-      "images": 996,
+      "images": 1000,
       "km": 26.452,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -3276,7 +3276,7 @@
     },
     {
       "sequence_id": "GBjUfCrQ1LO6Hyx5WEiwZs",
-      "images": 994,
+      "images": 1000,
       "km": 23.122,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -4076,7 +4076,7 @@
     },
     {
       "sequence_id": "ZNRHhdAK2zTIu3cLQiqmFl",
-      "images": 818,
+      "images": 824,
       "km": 17.304,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -5706,7 +5706,7 @@
     },
     {
       "sequence_id": "TDdRAqEgNW0BSvmz8fP4JX",
-      "images": 995,
+      "images": 1000,
       "km": 12.112,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -8346,7 +8346,7 @@
     },
     {
       "sequence_id": "6LZueCUsS01xfDtqyizI9F",
-      "images": 992,
+      "images": 1000,
       "km": 8.113,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -8856,7 +8856,7 @@
     },
     {
       "sequence_id": "KDCpV8dkYMstXe4qfbgwxo",
-      "images": 996,
+      "images": 1000,
       "km": 8.066,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -9296,7 +9296,7 @@
     },
     {
       "sequence_id": "SrlA51ohbg6ZWxkw2LKPiM",
-      "images": 991,
+      "images": 1000,
       "km": 8.054,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -9306,7 +9306,7 @@
     },
     {
       "sequence_id": "qXNVeKHBfFQb8k1t6mwvCj",
-      "images": 992,
+      "images": 1000,
       "km": 8.053,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -9516,7 +9516,7 @@
     },
     {
       "sequence_id": "Q826bNALvzhnkrR9wmtOCV",
-      "images": 992,
+      "images": 1000,
       "km": 8.05,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -9846,7 +9846,7 @@
     },
     {
       "sequence_id": "zBQpkb2vqxl1tE5PR76SeU",
-      "images": 991,
+      "images": 1000,
       "km": 8.044,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -9956,7 +9956,7 @@
     },
     {
       "sequence_id": "HfCNiukw4UjmEBRohSrvJ5",
-      "images": 992,
+      "images": 1000,
       "km": 8.043,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -10296,7 +10296,7 @@
     },
     {
       "sequence_id": "RhnZJyYglr7ao1MPXciTw8",
-      "images": 994,
+      "images": 1000,
       "km": 8.038,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -10386,7 +10386,7 @@
     },
     {
       "sequence_id": "Uns6HjWvSgwoqONJ4KkChB",
-      "images": 991,
+      "images": 1000,
       "km": 8.036,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -10756,7 +10756,7 @@
     },
     {
       "sequence_id": "sAqVR6oGrkpKLYaf4XFPmj",
-      "images": 992,
+      "images": 1000,
       "km": 8.032,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -12566,7 +12566,7 @@
     },
     {
       "sequence_id": "uPEicdz1DkGHNRCswvtQh6",
-      "images": 996,
+      "images": 1000,
       "km": 8.016,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -13506,7 +13506,7 @@
     },
     {
       "sequence_id": "k0Fdz6NmBvw5KEy2MCesV8",
-      "images": 972,
+      "images": 976,
       "km": 7.819,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -13576,7 +13576,7 @@
     },
     {
       "sequence_id": "QxYIq60JU3F7Kn92o1kZri",
-      "images": 962,
+      "images": 970,
       "km": 7.772,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -13836,7 +13836,7 @@
     },
     {
       "sequence_id": "tRA1bml0FgzNKrPW9HTBUn",
-      "images": 936,
+      "images": 939,
       "km": 7.606,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -13936,7 +13936,7 @@
     },
     {
       "sequence_id": "ubJtvwliy7HU65FpYCQK8R",
-      "images": 936,
+      "images": 941,
       "km": 7.564,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -15396,8 +15396,8 @@
     },
     {
       "sequence_id": "wLsYSGI96FQBWgiVuvaEHr",
-      "images": 303,
-      "km": 6.608,
+      "images": 306,
+      "km": 6.609,
       "username": "hcyen",
       "user_id": "101914818722206",
       "country": "Taiwan, Province of China",
@@ -15776,7 +15776,7 @@
     },
     {
       "sequence_id": "xRda9jyzUB7vk2Y8cMLZpl",
-      "images": 789,
+      "images": 795,
       "km": 6.371,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -15876,7 +15876,7 @@
     },
     {
       "sequence_id": "FyjHgdp3OmJ7EYzDvX5Mxu",
-      "images": 784,
+      "images": 788,
       "km": 6.339,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -16796,7 +16796,7 @@
     },
     {
       "sequence_id": "ABtUJXwlF4jrPe7sVdNE91",
-      "images": 712,
+      "images": 718,
       "km": 5.76,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -18816,7 +18816,7 @@
     },
     {
       "sequence_id": "84yb6dcHPQorEj1t0paWw5",
-      "images": 598,
+      "images": 603,
       "km": 4.84,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -18926,8 +18926,8 @@
     },
     {
       "sequence_id": "GiT0KyBLfY2skRhvnutjp9",
-      "images": 592,
-      "km": 4.809,
+      "images": 598,
+      "km": 4.81,
       "username": "hcyen",
       "user_id": "101914818722206",
       "country": "Taiwan, Province of China",
@@ -20336,7 +20336,7 @@
     },
     {
       "sequence_id": "y5woc79uNX4Yx6zPljHf1O",
-      "images": 548,
+      "images": 550,
       "km": 4.404,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -22026,7 +22026,7 @@
     },
     {
       "sequence_id": "LMOjtvaSmY1lkyb5zB4W3h",
-      "images": 501,
+      "images": 503,
       "km": 4.04,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -22226,7 +22226,7 @@
     },
     {
       "sequence_id": "xsHfZ7vpK6jmz5VgPBqlJc",
-      "images": 493,
+      "images": 497,
       "km": 3.998,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -22776,7 +22776,7 @@
     },
     {
       "sequence_id": "Gf5T1F6o4k3ESVm9hNUAXd",
-      "images": 481,
+      "images": 483,
       "km": 3.9,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -22936,7 +22936,7 @@
     },
     {
       "sequence_id": "grvtNKRy95UkFqI20MV1pL",
-      "images": 480,
+      "images": 482,
       "km": 3.868,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -23036,7 +23036,7 @@
     },
     {
       "sequence_id": "54Mi7ScmjFq8TsDIo6BxC9",
-      "images": 477,
+      "images": 479,
       "km": 3.847,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -37096,7 +37096,7 @@
     },
     {
       "sequence_id": "smtbQ0GLwMNgIc7kThEK4U",
-      "images": 293,
+      "images": 295,
       "km": 2.352,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -39216,7 +39216,7 @@
     },
     {
       "sequence_id": "9gjxu3qYaPQEOKCNioUkVR",
-      "images": 256,
+      "images": 257,
       "km": 2.056,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -39506,7 +39506,7 @@
     },
     {
       "sequence_id": "G42doXMzieHE7vKSn1fywt",
-      "images": 248,
+      "images": 252,
       "km": 2.011,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -45246,7 +45246,7 @@
     },
     {
       "sequence_id": "QV65teyHF3Dbiqa0fP1nsp",
-      "images": 172,
+      "images": 173,
       "km": 1.375,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -46506,7 +46506,7 @@
     },
     {
       "sequence_id": "OTQiRtMqo6BfShJ07YyZuX",
-      "images": 153,
+      "images": 157,
       "km": 1.248,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -52036,7 +52036,7 @@
     },
     {
       "sequence_id": "OZIlhwiqNkT9dvbxjP1azW",
-      "images": 101,
+      "images": 102,
       "km": 0.82,
       "username": "hcyen",
       "user_id": "101914818722206",

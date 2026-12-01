@@ -1,6 +1,6 @@
 {
   "organization_id": "333719471505834",
-  "generated_at": "2026-11-30T08:08:23.003747+00:00",
+  "generated_at": "2026-12-01T16:31:30.313029+00:00",
   "months_fetched": [
     "2025-01",
     "2025-02",
@@ -26,20 +26,22 @@
     "2026-10",
     "2026-11"
   ],
-  "months_pending_backfill": [],
-  "total_images": 3171546,
-  "total_sequences": 7979,
+  "months_pending_backfill": [
+    "2026-12"
+  ],
+  "total_images": 3177995,
+  "total_sequences": 7995,
   "total_users": 56,
   "total_countries": 17,
-  "total_km_covered": 25210.52,
+  "total_km_covered": 25318.496,
   "km_covered_note": "Straight-line (haversine) distance between consecutive images in the same sequence, summed. Not road-network distance - undercounts actual route length, and accuracy depends on capture density.",
   "by_country": [
     {
       "country": "Taiwan, Province of China",
-      "images": 1431644,
-      "sequences": 4051,
+      "images": 1433712,
+      "sequences": 4057,
       "users": 1,
-      "km": 13894.843
+      "km": 13917.823
     },
     {
       "country": "T\u00fcrkiye",
@@ -50,10 +52,10 @@
     },
     {
       "country": "India",
-      "images": 386524,
-      "sequences": 1024,
+      "images": 390905,
+      "sequences": 1034,
       "users": 43,
-      "km": 5549.771
+      "km": 5634.767
     },
     {
       "country": "Rwanda",
@@ -158,8 +160,8 @@
     {
       "username": "hcyen",
       "user_id": "101914818722206",
-      "images": 1452929,
-      "sequences": 4106,
+      "images": 1454997,
+      "sequences": 4112,
       "countries": [
         "China",
         "Hong Kong",
@@ -167,7 +169,7 @@
         "Macao",
         "Taiwan, Province of China"
       ],
-      "km": 14069.01
+      "km": 14091.99
     },
     {
       "username": "unen",
@@ -193,12 +195,12 @@
     {
       "username": "nileshjagtap",
       "user_id": "1604196696880044",
-      "images": 117823,
-      "sequences": 231,
+      "images": 118494,
+      "sequences": 233,
       "countries": [
         "India"
       ],
-      "km": 1838.205
+      "km": 1845.499
     },
     {
       "username": "Absawant",
@@ -213,12 +215,12 @@
     {
       "username": "AmrutaA",
       "user_id": "1237217097511568",
-      "images": 60190,
-      "sequences": 139,
+      "images": 63900,
+      "sequences": 147,
       "countries": [
         "India"
       ],
-      "km": 883.036
+      "km": 960.737
     },
     {
       "username": "rebekah24",
@@ -2448,9 +2450,9 @@
     },
     {
       "date": "2026-11-07",
-      "images": 4116,
-      "sequences": 14,
-      "km": 44.685
+      "images": 4138,
+      "sequences": 15,
+      "km": 45.237
     },
     {
       "date": "2026-11-08",
@@ -2466,9 +2468,9 @@
     },
     {
       "date": "2026-11-12",
-      "images": 15043,
-      "sequences": 33,
-      "km": 197.486
+      "images": 16226,
+      "sequences": 36,
+      "km": 214.301
     },
     {
       "date": "2026-11-13",
@@ -2478,9 +2480,9 @@
     },
     {
       "date": "2026-11-14",
-      "images": 46987,
-      "sequences": 88,
-      "km": 488.359
+      "images": 47636,
+      "sequences": 89,
+      "km": 495.102
     },
     {
       "date": "2026-11-15",
@@ -2520,9 +2522,9 @@
     },
     {
       "date": "2026-11-21",
-      "images": 9811,
-      "sequences": 37,
-      "km": 103.305
+      "images": 12338,
+      "sequences": 42,
+      "km": 164.19
     },
     {
       "date": "2026-11-22",
@@ -2538,21 +2540,27 @@
     },
     {
       "date": "2026-11-27",
-      "images": 31953,
+      "images": 31968,
       "sequences": 76,
-      "km": 364.868
+      "km": 364.869
     },
     {
       "date": "2026-11-28",
-      "images": 568,
+      "images": 569,
       "sequences": 1,
       "km": 3.626
     },
     {
       "date": "2026-11-29",
-      "images": 182,
-      "sequences": 1,
-      "km": 3.181
+      "images": 1220,
+      "sequences": 3,
+      "km": 13.986
+    },
+    {
+      "date": "2026-11-30",
+      "images": 1014,
+      "sequences": 4,
+      "km": 12.175
     }
   ],
   "by_sequence": [
@@ -2888,8 +2896,8 @@
     },
     {
       "sequence_id": "eVzdXmZNJFk50YoTBg6Cja",
-      "images": 989,
-      "km": 27.319,
+      "images": 1000,
+      "km": 27.32,
       "username": "hcyen",
       "user_id": "101914818722206",
       "country": "Taiwan, Province of China",
@@ -3117,6 +3125,16 @@
       "end_captured_at": 1742109627195
     },
     {
+      "sequence_id": "teN7kg0zacMPlsET4jHJun",
+      "images": 997,
+      "km": 24.428,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1795258654890,
+      "end_captured_at": 1795259764555
+    },
+    {
       "sequence_id": "e1ykJwB04TS8zhHKNOGDMa",
       "images": 998,
       "km": 24.302,
@@ -3235,6 +3253,16 @@
       "country": "India",
       "start_captured_at": 1795336885406,
       "end_captured_at": 1795338141817
+    },
+    {
+      "sequence_id": "QtUfeILJdZ8HbwRNE3xXns",
+      "images": 998,
+      "km": 23.576,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1795255743593,
+      "end_captured_at": 1795256987573
     },
     {
       "sequence_id": "H7reGJId4pLcSTnKVZwhEz",
@@ -5358,7 +5386,7 @@
     },
     {
       "sequence_id": "5gdpVnCB0LIE9PyvAZhSWH",
-      "images": 725,
+      "images": 728,
       "km": 13.055,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -6825,6 +6853,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1785689184682,
       "end_captured_at": 1785690095458
+    },
+    {
+      "sequence_id": "ZHR756VKSwsEqFujQD8izo",
+      "images": 997,
+      "km": 10.334,
+      "username": "hcyen",
+      "user_id": "101914818722206",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1795940055387,
+      "end_captured_at": 1795942156085
     },
     {
       "sequence_id": "rCU0f8IOtdnai3265ZqQb7",
@@ -13787,6 +13825,16 @@
       "end_captured_at": 1764105756000
     },
     {
+      "sequence_id": "tL8vUdPf6DgBIwaQOoT7lR",
+      "images": 496,
+      "km": 7.662,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1794468579180,
+      "end_captured_at": 1794469177708
+    },
+    {
       "sequence_id": "Csc9kVU1yAFTeRazJ4MfIn",
       "images": 997,
       "km": 7.658,
@@ -14295,6 +14343,16 @@
       "country": "India",
       "start_captured_at": 1772970669039,
       "end_captured_at": 1772971094039
+    },
+    {
+      "sequence_id": "pFMv4xG9J8hm3R0nTPoWVz",
+      "images": 310,
+      "km": 7.356,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1795259765602,
+      "end_captured_at": 1795260092608
     },
     {
       "sequence_id": "KapDFRrYqBCg9hN41fdMiV",
@@ -15237,6 +15295,16 @@
       "end_captured_at": 1758326814000
     },
     {
+      "sequence_id": "PUE6dp501r3FXZszu2NTBw",
+      "images": 649,
+      "km": 6.744,
+      "username": "nileshjagtap",
+      "user_id": "1604196696880044",
+      "country": "India",
+      "start_captured_at": 1794634339453,
+      "end_captured_at": 1794635071055
+    },
+    {
       "sequence_id": "apUOjNbGTliEFxR0XPQWzM",
       "images": 837,
       "km": 6.736,
@@ -15615,6 +15683,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1763426140000,
       "end_captured_at": 1763426856000
+    },
+    {
+      "sequence_id": "OFBgd9IH40GWi2LYVanzqh",
+      "images": 533,
+      "km": 6.512,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1794467876535,
+      "end_captured_at": 1794468444162
     },
     {
       "sequence_id": "QVNUGZ9tCLgM1oybnhrkvI",
@@ -16527,6 +16605,16 @@
       "end_captured_at": 1785707045291
     },
     {
+      "sequence_id": "Z4tPXcBWlsxp9vygRS7Omi",
+      "images": 493,
+      "km": 5.922,
+      "username": "hcyen",
+      "user_id": "101914818722206",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1796014301856,
+      "end_captured_at": 1796016041690
+    },
+    {
       "sequence_id": "JuIUGtaFOnVCYv1lBXb3jo",
       "images": 600,
       "km": 5.922,
@@ -16855,6 +16943,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1769294813000,
       "end_captured_at": 1769295675000
+    },
+    {
+      "sequence_id": "osxzKchiA7a6nJg2XbGO3y",
+      "images": 476,
+      "km": 5.739,
+      "username": "hcyen",
+      "user_id": "101914818722206",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1796016112927,
+      "end_captured_at": 1796017217397
     },
     {
       "sequence_id": "kOqoc2Fs95m71gBPtSuRLb",
@@ -20837,6 +20935,16 @@
       "end_captured_at": 1787430923816
     },
     {
+      "sequence_id": "hS3bE7s5zYxBn86Ukwiaec",
+      "images": 174,
+      "km": 4.303,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1795260334631,
+      "end_captured_at": 1795260576623
+    },
+    {
       "sequence_id": "GNxjTYvHbMdRca2w6eg0zW",
       "images": 875,
       "km": 4.298,
@@ -24508,7 +24616,7 @@
     },
     {
       "sequence_id": "ou6LMNUvlp13V9Ccj2Xi0D",
-      "images": 568,
+      "images": 569,
       "km": 3.626,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -34857,6 +34965,16 @@
       "end_captured_at": 1772912892000
     },
     {
+      "sequence_id": "lKo6pEr0PHS2NwDCOBqLjX",
+      "images": 154,
+      "km": 2.642,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1794467663239,
+      "end_captured_at": 1794467856747
+    },
+    {
       "sequence_id": "VphiL9OzKnZMrBGQo04XDC",
       "images": 218,
       "km": 2.641,
@@ -37348,7 +37466,7 @@
     },
     {
       "sequence_id": "rjPJpZ0wkA5TLDagKOUMl8",
-      "images": 68,
+      "images": 69,
       "km": 2.31,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -46917,6 +47035,16 @@
       "end_captured_at": 1776590454000
     },
     {
+      "sequence_id": "IEcJqyjXPbeGn96VKZ5dmC",
+      "images": 48,
+      "km": 1.223,
+      "username": "AmrutaA",
+      "user_id": "1237217097511568",
+      "country": "India",
+      "start_captured_at": 1795260199322,
+      "end_captured_at": 1795260264576
+    },
+    {
       "sequence_id": "5Ik8UR32f79mXjJKzLPQD4",
       "images": 102,
       "km": 1.222,
@@ -55917,6 +56045,16 @@
       "end_captured_at": 1756507282000
     },
     {
+      "sequence_id": "qUunOecItNQkXWoSlBr2Jm",
+      "images": 22,
+      "km": 0.551,
+      "username": "nileshjagtap",
+      "user_id": "1604196696880044",
+      "country": "India",
+      "start_captured_at": 1794015596415,
+      "end_captured_at": 1794015630758
+    },
+    {
       "sequence_id": "WxHQEkzo9bZwmpyCK1V3I6",
       "images": 14,
       "km": 0.551,
@@ -57285,6 +57423,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1763425246000,
       "end_captured_at": 1763425298000
+    },
+    {
+      "sequence_id": "0PRwfzLnDb4Tr18XeKuvJE",
+      "images": 41,
+      "km": 0.471,
+      "username": "hcyen",
+      "user_id": "101914818722206",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1795942556688,
+      "end_captured_at": 1795942645713
     },
     {
       "sequence_id": "IKjNF62avp5WRBC940PMTZ",
@@ -59495,6 +59643,16 @@
       "country": "Ghana",
       "start_captured_at": 1785772101326,
       "end_captured_at": 1785772391361
+    },
+    {
+      "sequence_id": "nxqrIR7QdfEsGFJymeSoj6",
+      "images": 30,
+      "km": 0.346,
+      "username": "hcyen",
+      "user_id": "101914818722206",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1796014154000,
+      "end_captured_at": 1796014233826
     },
     {
       "sequence_id": "IZEgAMuoHX8JeGvxTr3i40",
@@ -62865,6 +63023,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1778884238000,
       "end_captured_at": 1778884270000
+    },
+    {
+      "sequence_id": "ymD3MbzPd1BG5ZScaOqWtj",
+      "images": 15,
+      "km": 0.168,
+      "username": "hcyen",
+      "user_id": "101914818722206",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1796017218775,
+      "end_captured_at": 1796017234875
     },
     {
       "sequence_id": "DpWa36tJSFC8gTYoOqAr1w",

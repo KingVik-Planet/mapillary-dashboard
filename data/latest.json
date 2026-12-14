@@ -1,6 +1,6 @@
 {
   "organization_id": "333719471505834",
-  "generated_at": "2026-12-13T13:10:49.370405+00:00",
+  "generated_at": "2026-12-14T13:56:30.141256+00:00",
   "months_fetched": [
     "2025-01",
     "2025-02",
@@ -28,19 +28,19 @@
     "2026-12"
   ],
   "months_pending_backfill": [],
-  "total_images": 3193250,
-  "total_sequences": 8021,
-  "total_users": 59,
+  "total_images": 3210012,
+  "total_sequences": 8055,
+  "total_users": 62,
   "total_countries": 17,
-  "total_km_covered": 25431.605,
+  "total_km_covered": 25585.51,
   "km_covered_note": "Straight-line (haversine) distance between consecutive images in the same sequence, summed. Not road-network distance - undercounts actual route length, and accuracy depends on capture density.",
   "by_country": [
     {
       "country": "Taiwan, Province of China",
-      "images": 1447360,
-      "sequences": 4077,
-      "users": 4,
-      "km": 14018.242
+      "images": 1463140,
+      "sequences": 4109,
+      "users": 7,
+      "km": 14166.361
     },
     {
       "country": "T\u00fcrkiye",
@@ -58,10 +58,10 @@
     },
     {
       "country": "Rwanda",
-      "images": 116878,
-      "sequences": 134,
+      "images": 117860,
+      "sequences": 136,
       "users": 4,
-      "km": 522.854
+      "km": 528.641
     },
     {
       "country": "Ghana",
@@ -159,7 +159,7 @@
     {
       "username": "hcyen",
       "user_id": "101914818722206",
-      "images": 1463038,
+      "images": 1463056,
       "sequences": 4123,
       "countries": [
         "China",
@@ -234,12 +234,12 @@
     {
       "username": "kingvik",
       "user_id": "103644195212255",
-      "images": 53552,
-      "sequences": 77,
+      "images": 54534,
+      "sequences": 79,
       "countries": [
         "Rwanda"
       ],
-      "km": 320.731
+      "km": 326.518
     },
     {
       "username": "cmenttor",
@@ -314,6 +314,26 @@
       "km": 89.143
     },
     {
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "images": 7068,
+      "sequences": 12,
+      "countries": [
+        "Taiwan, Province of China"
+      ],
+      "km": 69.949
+    },
+    {
+      "username": "hebin606",
+      "user_id": "1019350217361591",
+      "images": 6419,
+      "sequences": 8,
+      "countries": [
+        "Taiwan, Province of China"
+      ],
+      "km": 50.643
+    },
+    {
       "username": "kiranahire",
       "user_id": "373226905045803",
       "images": 5932,
@@ -354,6 +374,16 @@
       "km": 100.81
     },
     {
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "images": 3758,
+      "sequences": 11,
+      "countries": [
+        "Taiwan, Province of China"
+      ],
+      "km": 32.912
+    },
+    {
       "username": "akashpuri",
       "user_id": "1633694637827630",
       "images": 3651,
@@ -366,22 +396,12 @@
     {
       "username": "Cordelia",
       "user_id": "2082892253114429",
-      "images": 2613,
+      "images": 2621,
       "sequences": 4,
       "countries": [
         "Taiwan, Province of China"
       ],
       "km": 23.626
-    },
-    {
-      "username": "hebin606",
-      "user_id": "1019350217361591",
-      "images": 2612,
-      "sequences": 3,
-      "countries": [
-        "Taiwan, Province of China"
-      ],
-      "km": 18.612
     },
     {
       "username": "rdugal",
@@ -494,6 +514,16 @@
       "km": 6.905
     },
     {
+      "username": "Kabe123",
+      "user_id": "758757949382118",
+      "images": 1119,
+      "sequences": 4,
+      "countries": [
+        "Taiwan, Province of China"
+      ],
+      "km": 13.223
+    },
+    {
       "username": "Fakatkarg1988",
       "user_id": "1026374412845214",
       "images": 1099,
@@ -576,12 +606,12 @@
     {
       "username": "nancyyyy",
       "user_id": "1866063774297687",
-      "images": 382,
+      "images": 384,
       "sequences": 2,
       "countries": [
         "Taiwan, Province of China"
       ],
-      "km": 4.102
+      "km": 4.105
     },
     {
       "username": "Stuti_8",
@@ -2617,21 +2647,27 @@
     },
     {
       "date": "2026-12-10",
-      "images": 310,
-      "sequences": 3,
-      "km": 2.91
+      "images": 424,
+      "sequences": 4,
+      "km": 3.506
+    },
+    {
+      "date": "2026-12-11",
+      "images": 868,
+      "sequences": 1,
+      "km": 5.191
     },
     {
       "date": "2026-12-12",
-      "images": 6420,
+      "images": 6438,
       "sequences": 7,
       "km": 41.335
     },
     {
       "date": "2026-12-13",
-      "images": 5607,
-      "sequences": 9,
-      "km": 46.34
+      "images": 21369,
+      "sequences": 41,
+      "km": 194.458
     }
   ],
   "by_sequence": [
@@ -6447,13 +6483,23 @@
     },
     {
       "sequence_id": "6qQ3YyPKucGoTUVjpRSnfv",
-      "images": 1529,
+      "images": 1535,
       "km": 11.196,
       "username": "hcyen",
       "user_id": "101914818722206",
       "country": "Taiwan, Province of China",
       "start_captured_at": 1797058999282,
       "end_captured_at": 1797059908752
+    },
+    {
+      "sequence_id": "ljhMOofyGua8sAENbxVI6v",
+      "images": 912,
+      "km": 11.192,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797147421249,
+      "end_captured_at": 1797148755619
     },
     {
       "sequence_id": "6e9ZjCQTVFvgoq0DUxdc4O",
@@ -6554,6 +6600,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1783216147065,
       "end_captured_at": 1783218693641
+    },
+    {
+      "sequence_id": "5iaEI36pdWgDbmcMrCtBY9",
+      "images": 996,
+      "km": 11.037,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797144580115,
+      "end_captured_at": 1797145768507
     },
     {
       "sequence_id": "cdG6NRkvLI1WF7EHrTMlgm",
@@ -6854,6 +6910,16 @@
       "country": "India",
       "start_captured_at": 1772166988000,
       "end_captured_at": 1772167793000
+    },
+    {
+      "sequence_id": "OHSU6sQV0Ee4RrdBvTyFg9",
+      "images": 992,
+      "km": 10.395,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797143519789,
+      "end_captured_at": 1797144578118
     },
     {
       "sequence_id": "4wylCB2LQDxproEIF7JqT8",
@@ -7286,6 +7352,16 @@
       "end_captured_at": 1786913928651
     },
     {
+      "sequence_id": "NTUb43iI2Kopd91jESzrgB",
+      "images": 994,
+      "km": 9.597,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797141859826,
+      "end_captured_at": 1797143093449
+    },
+    {
       "sequence_id": "Ftvl8YcAGC5SzK2rfoXjD6",
       "images": 860,
       "km": 9.559,
@@ -7486,6 +7562,16 @@
       "end_captured_at": 1788745560707
     },
     {
+      "sequence_id": "gkKjuavVrHMEhPxTbWntqd",
+      "images": 994,
+      "km": 9.222,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797133976798,
+      "end_captured_at": 1797135284804
+    },
+    {
       "sequence_id": "m4KXkUCNceoVs2d1rzLlQq",
       "images": 998,
       "km": 9.221,
@@ -7594,6 +7680,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1787432008811,
       "end_captured_at": 1787432417629
+    },
+    {
+      "sequence_id": "vLWRyMVTE4w0qrx8ckKo17",
+      "images": 994,
+      "km": 8.978,
+      "username": "hebin606",
+      "user_id": "1019350217361591",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797141228133,
+      "end_captured_at": 1797142488648
     },
     {
       "sequence_id": "fkWtMSadKv4iD5oYw2N0ex",
@@ -7787,7 +7883,7 @@
     },
     {
       "sequence_id": "ATzKJqCyBYZfPMOblIoS0w",
-      "images": 997,
+      "images": 1000,
       "km": 8.74,
       "username": "Cordelia",
       "user_id": "2082892253114429",
@@ -7854,6 +7950,16 @@
       "country": "India",
       "start_captured_at": 1765614656128,
       "end_captured_at": 1765615963270
+    },
+    {
+      "sequence_id": "L3NH8aU9sln7g0VDCdpcjF",
+      "images": 904,
+      "km": 8.556,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797148938787,
+      "end_captured_at": 1797150464480
     },
     {
       "sequence_id": "kE5opm8Bb1jqJNUDfAvcYK",
@@ -8116,6 +8222,16 @@
       "end_captured_at": 1768465296757
     },
     {
+      "sequence_id": "MrqR7HgOn4UJjpl01tCa2S",
+      "images": 993,
+      "km": 8.312,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797132718901,
+      "end_captured_at": 1797133975817
+    },
+    {
       "sequence_id": "qMey3cODst0U9WJjmAdfRE",
       "images": 490,
       "km": 8.295,
@@ -8184,6 +8300,16 @@
       "country": "India",
       "start_captured_at": 1765512912860,
       "end_captured_at": 1765514356510
+    },
+    {
+      "sequence_id": "Rmw84AjbCQV1k7pxsFny0T",
+      "images": 996,
+      "km": 8.255,
+      "username": "hebin606",
+      "user_id": "1019350217361591",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797132902840,
+      "end_captured_at": 1797134300548
     },
     {
       "sequence_id": "bOIizwdZ7U5tCa236QV98p",
@@ -13717,7 +13843,7 @@
     },
     {
       "sequence_id": "RVyZSdj5gEw8lfFsnDCBib",
-      "images": 1881,
+      "images": 1887,
       "km": 7.803,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -14276,8 +14402,18 @@
       "end_captured_at": 1794705211261
     },
     {
+      "sequence_id": "h9In8zeQ6wkAXBSjMLipvH",
+      "images": 996,
+      "km": 7.507,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797133835109,
+      "end_captured_at": 1797134940279
+    },
+    {
       "sequence_id": "8PQ0EBjWMCvoaKIb4rk2YF",
-      "images": 999,
+      "images": 1000,
       "km": 7.507,
       "username": "hebin606",
       "user_id": "1019350217361591",
@@ -14437,7 +14573,7 @@
     },
     {
       "sequence_id": "KP6uS8eb9n3JUhAl0zx5Nd",
-      "images": 997,
+      "images": 1000,
       "km": 7.404,
       "username": "hebin606",
       "user_id": "1019350217361591",
@@ -14676,6 +14812,16 @@
       "end_captured_at": 1740282482999
     },
     {
+      "sequence_id": "Th8B0XwIFmKvxDjdnRWpCz",
+      "images": 994,
+      "km": 7.24,
+      "username": "hebin606",
+      "user_id": "1019350217361591",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797142789698,
+      "end_captured_at": 1797143840834
+    },
+    {
       "sequence_id": "b8TrOuDMqY9Fz64X2Z5CKd",
       "images": 899,
       "km": 7.24,
@@ -14694,6 +14840,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1794467844627,
       "end_captured_at": 1794469039945
+    },
+    {
+      "sequence_id": "tw6ogHaFI0Am4bQYkze5Js",
+      "images": 994,
+      "km": 7.219,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797130080249,
+      "end_captured_at": 1797131554826
     },
     {
       "sequence_id": "MgPuQchtUBIRr7iVw6LZ90",
@@ -15466,6 +15622,16 @@
       "end_captured_at": 1762294012000
     },
     {
+      "sequence_id": "yPZBAhWMN5ujQmGJxwKpdC",
+      "images": 591,
+      "km": 6.722,
+      "username": "Kabe123",
+      "user_id": "758757949382118",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797150363126,
+      "end_captured_at": 1797150943037
+    },
+    {
       "sequence_id": "AMVSI1eWhikDnEYZNRTfjL",
       "images": 833,
       "km": 6.713,
@@ -16167,7 +16333,7 @@
     },
     {
       "sequence_id": "UO5KdgCGoHaT3ne2YV4u71",
-      "images": 1439,
+      "images": 1445,
       "km": 6.312,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -16437,7 +16603,7 @@
     },
     {
       "sequence_id": "Kzy7LxwvH6GRI2PtS0VJp8",
-      "images": 633,
+      "images": 635,
       "km": 6.143,
       "username": "Cordelia",
       "user_id": "2082892253114429",
@@ -16494,6 +16660,16 @@
       "country": "India",
       "start_captured_at": 1773745270100,
       "end_captured_at": 1773746860100
+    },
+    {
+      "sequence_id": "Ke0YC6rIlshBoN1QPdfEGm",
+      "images": 610,
+      "km": 6.063,
+      "username": "hebin606",
+      "user_id": "1019350217361591",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797134301869,
+      "end_captured_at": 1797135112310
     },
     {
       "sequence_id": "J3OVYoPK28GvQzHgU6cqtb",
@@ -17897,7 +18073,7 @@
     },
     {
       "sequence_id": "nA6UxDvMF0BYgh2c7mIiwy",
-      "images": 623,
+      "images": 625,
       "km": 5.322,
       "username": "Cordelia",
       "user_id": "2082892253114429",
@@ -18234,6 +18410,16 @@
       "country": "India",
       "start_captured_at": 1771330559496,
       "end_captured_at": 1771331409720
+    },
+    {
+      "sequence_id": "7f8zaL6x0Q1YqedhSAFcnP",
+      "images": 868,
+      "km": 5.191,
+      "username": "kingvik",
+      "user_id": "103644195212255",
+      "country": "Rwanda",
+      "start_captured_at": 1796983350585,
+      "end_captured_at": 1796984018475
     },
     {
       "sequence_id": "2SzdseC31PFh5uYO7yljnv",
@@ -20836,6 +21022,16 @@
       "end_captured_at": 1778697041000
     },
     {
+      "sequence_id": "S0sXkiBRuL85zdAKe2pDCx",
+      "images": 457,
+      "km": 4.362,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797145770374,
+      "end_captured_at": 1797146388589
+    },
+    {
       "sequence_id": "V7oyKx4z2lvU8juSZfhIdW",
       "images": 546,
       "km": 4.362,
@@ -21716,6 +21912,16 @@
       "end_captured_at": 1794564715885
     },
     {
+      "sequence_id": "UxmBGAELhkOgZ2yXNeIwn1",
+      "images": 335,
+      "km": 4.161,
+      "username": "Kabe123",
+      "user_id": "758757949382118",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797149746835,
+      "end_captured_at": 1797150077037
+    },
+    {
       "sequence_id": "oN9BXg42whjKH0yucULPFM",
       "images": 517,
       "km": 4.154,
@@ -22224,6 +22430,16 @@
       "country": "Ghana",
       "start_captured_at": 1785743835000,
       "end_captured_at": 1785744133000
+    },
+    {
+      "sequence_id": "bRzYAHfCGrky49hEpdMDeu",
+      "images": 259,
+      "km": 4.067,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797141243019,
+      "end_captured_at": 1797141653171
     },
     {
       "sequence_id": "hQj7MU8SERqixIzVO6vwBg",
@@ -24147,7 +24363,7 @@
     },
     {
       "sequence_id": "nHihLPuO952qUwXYKj8cSF",
-      "images": 616,
+      "images": 617,
       "km": 3.701,
       "username": "hebin606",
       "user_id": "1019350217361591",
@@ -28287,7 +28503,7 @@
     },
     {
       "sequence_id": "BahxCKcDw5QTW0Y6uIzEgy",
-      "images": 360,
+      "images": 361,
       "km": 3.421,
       "username": "Cordelia",
       "user_id": "2082892253114429",
@@ -30324,6 +30540,16 @@
       "country": "T\u00fcrkiye",
       "start_captured_at": 1764748908012,
       "end_captured_at": 1764749027867
+    },
+    {
+      "sequence_id": "W4LNecu1MlIj9QOk7vbsho",
+      "images": 405,
+      "km": 3.262,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797135873838,
+      "end_captured_at": 1797136437396
     },
     {
       "sequence_id": "WdiVYTQokuPUr2ymRlNbfG",
@@ -35926,6 +36152,16 @@
       "end_captured_at": 1776578985000
     },
     {
+      "sequence_id": "QB9LAoMSVURgDcwl31Z50W",
+      "images": 248,
+      "km": 2.553,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797143094316,
+      "end_captured_at": 1797143412217
+    },
+    {
       "sequence_id": "ayU08oVA56LYNptW7d2bDc",
       "images": 733,
       "km": 2.551,
@@ -37596,6 +37832,16 @@
       "end_captured_at": 1759093165000
     },
     {
+      "sequence_id": "BPSwQlOELUKs9qDMXpGzaW",
+      "images": 185,
+      "km": 2.333,
+      "username": "nancyyyy",
+      "user_id": "1866063774297687",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797141555052,
+      "end_captured_at": 1797141783056
+    },
+    {
       "sequence_id": "hkprO4cQ2gqns50zvKAitl",
       "images": 704,
       "km": 2.333,
@@ -37614,16 +37860,6 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1778892969000,
       "end_captured_at": 1778893547500
-    },
-    {
-      "sequence_id": "BPSwQlOELUKs9qDMXpGzaW",
-      "images": 184,
-      "km": 2.33,
-      "username": "nancyyyy",
-      "user_id": "1866063774297687",
-      "country": "Taiwan, Province of China",
-      "start_captured_at": 1797141555052,
-      "end_captured_at": 1797141776040
     },
     {
       "sequence_id": "xqsRUv0ZcH5dMjkr4GSbWF",
@@ -41627,7 +41863,7 @@
     },
     {
       "sequence_id": "sTqWDrUCPlcjadbHRxwehn",
-      "images": 198,
+      "images": 199,
       "km": 1.772,
       "username": "nancyyyy",
       "user_id": "1866063774297687",
@@ -42114,6 +42350,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1778788246000,
       "end_captured_at": 1778788491000
+    },
+    {
+      "sequence_id": "3sgm4UovhZx1OfiPIB6F75",
+      "images": 198,
+      "km": 1.714,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797129378354,
+      "end_captured_at": 1797129832870
     },
     {
       "sequence_id": "tLnjm68UD9AITpOiCaHkJu",
@@ -44316,6 +44562,16 @@
       "end_captured_at": 1775974114000
     },
     {
+      "sequence_id": "rUCZHSRnN6Luyszavf7Ixb",
+      "images": 208,
+      "km": 1.496,
+      "username": "hebin606",
+      "user_id": "1019350217361591",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797142543781,
+      "end_captured_at": 1797142773176
+    },
+    {
       "sequence_id": "P84fNnGaTxAVB1I9bk0qDd",
       "images": 188,
       "km": 1.496,
@@ -44534,6 +44790,16 @@
       "country": "Ghana",
       "start_captured_at": 1786381462419,
       "end_captured_at": 1786382720050
+    },
+    {
+      "sequence_id": "ewEYC8FBQ7Jvyp16gR9IPS",
+      "images": 158,
+      "km": 1.48,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797134941246,
+      "end_captured_at": 1797135134283
     },
     {
       "sequence_id": "rxzXUolVn1T23MpmgIcFWH",
@@ -47846,6 +48112,16 @@
       "end_captured_at": 1765513246134
     },
     {
+      "sequence_id": "CfF5QHaUhwYBOeMPZpAlcG",
+      "images": 122,
+      "km": 1.181,
+      "username": "Kabe123",
+      "user_id": "758757949382118",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797151819460,
+      "end_captured_at": 1797151945042
+    },
+    {
       "sequence_id": "sdBQTtIvA1HER6u2CKfo0N",
       "images": 146,
       "km": 1.18,
@@ -48064,6 +48340,16 @@
       "country": "T\u00fcrkiye",
       "start_captured_at": 1776589432000,
       "end_captured_at": 1776589603000
+    },
+    {
+      "sequence_id": "Ga8qdt7AnWfbiomhcC6QLX",
+      "images": 71,
+      "km": 1.158,
+      "username": "Kabe123",
+      "user_id": "758757949382118",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797150952108,
+      "end_captured_at": 1797151019032
     },
     {
       "sequence_id": "XTyQDNGmZFMJoCSjgpHBVK",
@@ -48884,6 +49170,16 @@
       "country": "T\u00fcrkiye",
       "start_captured_at": 1790489313000,
       "end_captured_at": 1790489591000
+    },
+    {
+      "sequence_id": "Qoi9JjvM64dTFal5DZufnb",
+      "images": 162,
+      "km": 1.091,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797141692813,
+      "end_captured_at": 1797141875736
     },
     {
       "sequence_id": "8A9snQ7M4W3LJkutpyTNh1",
@@ -52836,6 +53132,16 @@
       "end_captured_at": 1765186351533
     },
     {
+      "sequence_id": "q4GeQzLak7ygu1AlT6WcHm",
+      "images": 93,
+      "km": 0.795,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797129972446,
+      "end_captured_at": 1797130069815
+    },
+    {
       "sequence_id": "AW2p86ze7PbHGVSNZ913Yj",
       "images": 350,
       "km": 0.794,
@@ -55664,6 +55970,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1783046884256,
       "end_captured_at": 1783047059944
+    },
+    {
+      "sequence_id": "3dU7rXzIavxuh04kN5eGZ6",
+      "images": 114,
+      "km": 0.596,
+      "username": "kingvik",
+      "user_id": "103644195212255",
+      "country": "Rwanda",
+      "start_captured_at": 1796907322225,
+      "end_captured_at": 1796907742805
     },
     {
       "sequence_id": "DCdaei6Uorcsz7N09ZPGwn",
@@ -61976,6 +62292,16 @@
       "end_captured_at": 1764451048000
     },
     {
+      "sequence_id": "qDyOoLBZAmRbi1jUJdeWE6",
+      "images": 36,
+      "km": 0.232,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797125771082,
+      "end_captured_at": 1797125858412
+    },
+    {
       "sequence_id": "Jst1f7PMQCe4FVdyi0LgWN",
       "images": 30,
       "km": 0.232,
@@ -63916,6 +64242,16 @@
       "end_captured_at": 1773457559210
     },
     {
+      "sequence_id": "cHzsydunTL35BOQGXjilqM",
+      "images": 3,
+      "km": 0.149,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797150075317,
+      "end_captured_at": 1797150087755
+    },
+    {
       "sequence_id": "Em0oYq5tlCjdhRHZpWDuO4",
       "images": 14,
       "km": 0.149,
@@ -64914,6 +65250,16 @@
       "country": "Ghana",
       "start_captured_at": 1786189206311,
       "end_captured_at": 1786189290904
+    },
+    {
+      "sequence_id": "VqJ0lbEMFpwUB81k3dP7O6",
+      "images": 25,
+      "km": 0.113,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797135285848,
+      "end_captured_at": 1797135324279
     },
     {
       "sequence_id": "IFjZvqQaYEBGl4m0zgkUXc",
@@ -73306,6 +73652,16 @@
       "end_captured_at": 1792060369959
     },
     {
+      "sequence_id": "fON9TXSnWGiyl8quxLA5Ct",
+      "images": 2,
+      "km": 0.006,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797147415553,
+      "end_captured_at": 1797147417944
+    },
+    {
       "sequence_id": "5RUFznh3EYI1abPCtqfocO",
       "images": 4,
       "km": 0.006,
@@ -74224,6 +74580,16 @@
       "country": "Ghana",
       "start_captured_at": 1786355137706,
       "end_captured_at": 1786355150122
+    },
+    {
+      "sequence_id": "SoVWuGRCTJik298BMfygxU",
+      "images": 4,
+      "km": 0.002,
+      "username": "brlin",
+      "user_id": "1808447669894548",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797143441589,
+      "end_captured_at": 1797143446622
     },
     {
       "sequence_id": "lG3MDSgyJte6BUYZjA7cW8",
@@ -82844,6 +83210,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1795782833000,
       "end_captured_at": 1795782833000
+    },
+    {
+      "sequence_id": "7yGrI9dVqNSWm2HEgTf3Jv",
+      "images": 1,
+      "km": 0.0,
+      "username": "nikuna196",
+      "user_id": "110428108771739",
+      "country": "Taiwan, Province of China",
+      "start_captured_at": 1797150069306,
+      "end_captured_at": 1797150069306
     }
   ]
 }

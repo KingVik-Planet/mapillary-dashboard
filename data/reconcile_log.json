@@ -33,6 +33,12 @@
       "fetched": 56491,
       "new_records": 1286,
       "total_after": 56493
+    },
+    {
+      "run_at": "2026-12-21T20:36:47.336103+00:00",
+      "fetched": 58291,
+      "new_records": 1800,
+      "total_after": 58293
     }
   ],
   "2026-10": [

@@ -1,6 +1,6 @@
 {
   "organization_id": "333719471505834",
-  "generated_at": "2026-12-20T05:24:22.484850+00:00",
+  "generated_at": "2026-12-21T05:59:29.193205+00:00",
   "months_fetched": [
     "2025-01",
     "2025-02",
@@ -28,16 +28,16 @@
     "2026-12"
   ],
   "months_pending_backfill": [],
-  "total_images": 3350673,
-  "total_sequences": 8312,
+  "total_images": 3355453,
+  "total_sequences": 8316,
   "total_users": 62,
   "total_countries": 17,
-  "total_km_covered": 26819.965,
+  "total_km_covered": 26849.053,
   "km_covered_note": "Straight-line (haversine) distance between consecutive images in the same sequence, summed. Not road-network distance - undercounts actual route length, and accuracy depends on capture density.",
   "by_country": [
     {
       "country": "Taiwan, Province of China",
-      "images": 1602598,
+      "images": 1602603,
       "sequences": 4364,
       "users": 7,
       "km": 15392.288
@@ -86,10 +86,10 @@
     },
     {
       "country": "Albania",
-      "images": 10044,
-      "sequences": 14,
+      "images": 14819,
+      "sequences": 18,
       "users": 1,
-      "km": 49.219
+      "km": 78.307
     },
     {
       "country": "China",
@@ -159,7 +159,7 @@
     {
       "username": "hcyen",
       "user_id": "101914818722206",
-      "images": 1594882,
+      "images": 1594887,
       "sequences": 4364,
       "countries": [
         "China",
@@ -284,6 +284,16 @@
       "km": 82.789
     },
     {
+      "username": "Irdi",
+      "user_id": "103083766026977",
+      "images": 14819,
+      "sequences": 18,
+      "countries": [
+        "Albania"
+      ],
+      "km": 78.307
+    },
+    {
       "username": "Amol_Pawar",
       "user_id": "2045782772719776",
       "images": 10747,
@@ -292,16 +302,6 @@
         "India"
       ],
       "km": 34.278
-    },
-    {
-      "username": "Irdi",
-      "user_id": "103083766026977",
-      "images": 10044,
-      "sequences": 14,
-      "countries": [
-        "Albania"
-      ],
-      "km": 49.219
     },
     {
       "username": "hebin606",
@@ -2695,9 +2695,15 @@
     },
     {
       "date": "2026-12-18",
-      "images": 2373,
+      "images": 2378,
       "sequences": 13,
       "km": 18.451
+    },
+    {
+      "date": "2026-12-20",
+      "images": 4775,
+      "sequences": 4,
+      "km": 29.088
     }
   ],
   "by_sequence": [
@@ -7502,6 +7508,16 @@
       "end_captured_at": 1797146429037
     },
     {
+      "sequence_id": "6bJp2a3BMQClmtxXYkRIq5",
+      "images": 1597,
+      "km": 9.956,
+      "username": "Irdi",
+      "user_id": "103083766026977",
+      "country": "Albania",
+      "start_captured_at": 1797770768779,
+      "end_captured_at": 1797771250250
+    },
+    {
       "sequence_id": "OedPBYJ0DN6IqLnQ7VloRx",
       "images": 695,
       "km": 9.931,
@@ -7962,6 +7978,16 @@
       "end_captured_at": 1793092830921
     },
     {
+      "sequence_id": "3QzukexHZCV4A62mIi89ap",
+      "images": 1473,
+      "km": 9.141,
+      "username": "Irdi",
+      "user_id": "103083766026977",
+      "country": "Albania",
+      "start_captured_at": 1797770286375,
+      "end_captured_at": 1797770767789
+    },
+    {
       "sequence_id": "8v2JF1EkfY3hLPtN7qmsdx",
       "images": 475,
       "km": 9.094,
@@ -8090,6 +8116,16 @@
       "country": "India",
       "start_captured_at": 1794387233852,
       "end_captured_at": 1794387649232
+    },
+    {
+      "sequence_id": "ML8IE3cZ1FeC9qSpQWsxk6",
+      "images": 1476,
+      "km": 8.871,
+      "username": "Irdi",
+      "user_id": "103083766026977",
+      "country": "Albania",
+      "start_captured_at": 1797769802979,
+      "end_captured_at": 1797770285330
     },
     {
       "sequence_id": "DnfIlA8S0HYKdkPGt2hBUa",
@@ -18473,7 +18509,7 @@
     },
     {
       "sequence_id": "b2JzdF1Yc6ing0LeOv3ACW",
-      "images": 695,
+      "images": 698,
       "km": 5.646,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -41163,7 +41199,7 @@
     },
     {
       "sequence_id": "pTWfCi0kAU3jdLauFKEyPe",
-      "images": 261,
+      "images": 262,
       "km": 2.102,
       "username": "hcyen",
       "user_id": "101914818722206",
@@ -50812,6 +50848,16 @@
       "end_captured_at": 1786205356301
     },
     {
+      "sequence_id": "KdmBqJoAfCQcjUI4li10Fw",
+      "images": 229,
+      "km": 1.119,
+      "username": "Irdi",
+      "user_id": "103083766026977",
+      "country": "Albania",
+      "start_captured_at": 1797771251240,
+      "end_captured_at": 1797771353320
+    },
+    {
       "sequence_id": "rBJWbIz4e1FA5GHTuMjm80",
       "images": 146,
       "km": 1.118,
@@ -57813,7 +57859,7 @@
     },
     {
       "sequence_id": "70HOFILJDQYfsdXtnl1CrA",
-      "images": 77,
+      "images": 78,
       "km": 0.615,
       "username": "hcyen",
       "user_id": "101914818722206",

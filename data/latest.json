@@ -1,6 +1,6 @@
 {
   "organization_id": "333719471505834",
-  "generated_at": "2026-12-22T18:50:56.296157+00:00",
+  "generated_at": "2026-12-23T05:54:14.959453+00:00",
   "months_fetched": [
     "2025-01",
     "2025-02",
@@ -28,11 +28,11 @@
     "2026-12"
   ],
   "months_pending_backfill": [],
-  "total_images": 3358151,
-  "total_sequences": 8321,
-  "total_users": 62,
+  "total_images": 3360155,
+  "total_sequences": 8326,
+  "total_users": 63,
   "total_countries": 17,
-  "total_km_covered": 26883.705,
+  "total_km_covered": 26923.366,
   "km_covered_note": "Straight-line (haversine) distance between consecutive images in the same sequence, summed. Not road-network distance - undercounts actual route length, and accuracy depends on capture density.",
   "by_country": [
     {
@@ -58,7 +58,7 @@
     },
     {
       "country": "Rwanda",
-      "images": 119586,
+      "images": 119590,
       "sequences": 138,
       "users": 4,
       "km": 542.7
@@ -113,6 +113,13 @@
       "km": 17.065
     },
     {
+      "country": "United States",
+      "images": 2076,
+      "sequences": 7,
+      "users": 2,
+      "km": 41.34
+    },
+    {
       "country": "Chile",
       "images": 1456,
       "sequences": 5,
@@ -139,13 +146,6 @@
       "sequences": 14,
       "users": 1,
       "km": 6.301
-    },
-    {
-      "country": "United States",
-      "images": 76,
-      "sequences": 2,
-      "users": 1,
-      "km": 1.679
     },
     {
       "country": "Spain",
@@ -234,7 +234,7 @@
     {
       "username": "kingvik",
       "user_id": "103644195212255",
-      "images": 56260,
+      "images": 56264,
       "sequences": 81,
       "countries": [
         "Rwanda"
@@ -452,6 +452,16 @@
         "India"
       ],
       "km": 13.336
+    },
+    {
+      "username": "Mapiate",
+      "user_id": "104450415602612",
+      "images": 2000,
+      "sequences": 5,
+      "countries": [
+        "United States"
+      ],
+      "km": 39.66
     },
     {
       "username": "VVM15",
@@ -2707,9 +2717,15 @@
     },
     {
       "date": "2026-12-21",
-      "images": 853,
+      "images": 857,
       "sequences": 1,
       "km": 6.564
+    },
+    {
+      "date": "2026-12-22",
+      "images": 2000,
+      "sequences": 5,
+      "km": 39.66
     }
   ],
   "by_sequence": [
@@ -2942,6 +2958,16 @@
       "country": "India",
       "start_captured_at": 1766917944323,
       "end_captured_at": 1766919782275
+    },
+    {
+      "sequence_id": "NFhers4EozwkxbtDBMTSX1",
+      "images": 998,
+      "km": 29.207,
+      "username": "Mapiate",
+      "user_id": "104450415602612",
+      "country": "United States",
+      "start_captured_at": 1797956445061,
+      "end_captured_at": 1797957465030
     },
     {
       "sequence_id": "sc7lVObC6MaXE84fvQjuJF",
@@ -7632,6 +7658,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1797151045426,
       "end_captured_at": 1797152236925
+    },
+    {
+      "sequence_id": "9vHGfJhztgwO3I7KQyL2YZ",
+      "images": 871,
+      "km": 9.815,
+      "username": "Mapiate",
+      "user_id": "104450415602612",
+      "country": "United States",
+      "start_captured_at": 1797955096255,
+      "end_captured_at": 1797956444034
     },
     {
       "sequence_id": "wORJcjH1IbCszKhD5oBFev",
@@ -16905,7 +16941,7 @@
     },
     {
       "sequence_id": "eXKd6HRwlLMSGO519hFTxQ",
-      "images": 853,
+      "images": 857,
       "km": 6.564,
       "username": "kingvik",
       "user_id": "103644195212255",
@@ -59544,6 +59580,16 @@
       "end_captured_at": 1773625464100
     },
     {
+      "sequence_id": "tfGMlWPdk0QRLuv2iVaBJ4",
+      "images": 125,
+      "km": 0.509,
+      "username": "Mapiate",
+      "user_id": "104450415602612",
+      "country": "United States",
+      "start_captured_at": 1797954971713,
+      "end_captured_at": 1797955079039
+    },
+    {
       "sequence_id": "xwW8KtIbvoNFm06AnGyXua",
       "images": 43,
       "km": 0.508,
@@ -67172,6 +67218,16 @@
       "country": "Rwanda",
       "start_captured_at": 1794648018447,
       "end_captured_at": 1794648105301
+    },
+    {
+      "sequence_id": "1m4nsha2DCP6VjE3WoOrYR",
+      "images": 5,
+      "km": 0.13,
+      "username": "Mapiate",
+      "user_id": "104450415602612",
+      "country": "United States",
+      "start_captured_at": 1797957466052,
+      "end_captured_at": 1797957470040
     },
     {
       "sequence_id": "B0gSaPLxiE37dcZ4etpOhU",
@@ -85922,6 +85978,16 @@
       "country": "Taiwan, Province of China",
       "start_captured_at": 1797061748000,
       "end_captured_at": 1797061748000
+    },
+    {
+      "sequence_id": "CfFY2xTQ8iw1GgN693Ro50",
+      "images": 1,
+      "km": 0.0,
+      "username": "Mapiate",
+      "user_id": "104450415602612",
+      "country": "United States",
+      "start_captured_at": 1797954960127,
+      "end_captured_at": 1797954960127
     }
   ]
 }

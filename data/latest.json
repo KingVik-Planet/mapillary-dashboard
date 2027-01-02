@@ -1,6 +1,6 @@
 {
   "organization_id": "333719471505834",
-  "generated_at": "2027-01-01T07:37:17.703313+00:00",
+  "generated_at": "2027-01-02T05:52:04.898859+00:00",
   "months_fetched": [
     "2025-01",
     "2025-02",
@@ -25,11 +25,10 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
-  ],
-  "months_pending_backfill": [
+    "2026-12",
     "2027-01"
   ],
+  "months_pending_backfill": [],
   "total_images": 3519451,
   "total_sequences": 8712,
   "total_users": 63,
